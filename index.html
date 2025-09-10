@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🐱 香港貓咪營養健康協會 | Hong Kong Cat Nutrition and Wellness Association</title>
+  <meta name="description" content="香港貓咪營養健康協會：公司簡介、產品介紹、購買連結。"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap');
+    body { font-family: 'Noto Sans TC', sans-serif; }
+    .card-hover { transition: transform .3s ease, box-shadow .3s ease; }
+    .card-hover:hover { transform: translateY(-3px); box-shadow: 0 15px 35px rgba(148,163,184,.15); }
+    .btn-primary { background: linear-gradient(135deg,#a7f3d0 0%,#6ee7b7 50%,#34d399 100%); transition: all .3s ease; }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 25px rgba(52,211,153,.25); }
+    .japanese-shadow { box-shadow: 0 4px 20px rgba(148,163,184,.12); }
+    .soft-border { border: 1px solid rgba(226,232,240,.8); }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- 導航欄 -->
+  <nav class="bg-white/95 backdrop-blur-sm japanese-shadow fixed w-full top-0 z-50 soft-border">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex justify-between items-center py-4">
+        <div class="text-2xl font-medium text-slate-700">🌸 香港貓咪營養健康協會</div>
+        <div class="hidden md:flex space-x-8">
+          <a href="#about" class="text-slate-600 hover:text-emerald-500 transition duration-300 font-light">公司簡介</a>
+          <a href="#products" class="text-slate-600 hover:text-emerald-500 transition duration-300 font-light">產品介紹</a>
+          <a href="#purchase" class="text-slate-600 hover:text-emerald-500 transition duration-300 font-light">立即購買</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden text-slate-600" aria-label="Toggle menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="#about" class="block py-2 text-slate-600 hover:text-emerald-500 font-light">公司簡介</a>
+        <a href="#products" class="block py-2 text-slate-600 hover:text-emerald-500 font-light">產品介紹</a>
+        <a href="#purchase" class="block py-2 text-slate-600 hover:text-emerald-500 font-light">立即購買</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主橫幅 (Cover Photo) -->
+  <section class="relative text-slate-700 pt-28 pb-20 bg-center bg-cover"
+           style="background-image:url('your-cover.jpg')">
+    <div class="absolute inset-0 bg-white/60"></div>
+    <div class="relative max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-light mb-8 leading-relaxed">🌸 香港貓咪營養健康協會 🌸</h1>
+      <p class="text-lg md:text-xl mb-6 text-slate-600 font-light">Hong Kong Cat Nutrition and Wellness Association</p>
+      <p class="text-xl md:text-2xl mb-12 text-slate-600 font-light">守護每一隻貓咪的健康與快樂 🐾</p>
+      <a href="#about" class="inline-block bg-white text-emerald-600 px-10 py-4 rounded-full font-light hover:bg-emerald-50 transition duration-300 japanese-shadow">了解更多 ✨</a>
+    </div>
+  </section>
+
+  <!-- 公司簡介 -->
+  <section id="about" class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-20">
+        <h2 class="text-4xl font-light text-slate-700 mb-6">關於我們 🌿</h2>
+        <div class="w-16 h-0.5 bg-emerald-300 mx-auto mb-10"></div>
+        <p class="text-xl text-slate-600 max-w-3xl mx-auto font-light leading-relaxed">
+          我們是香港專業的貓咪營養健康協會，致力於提升貓咪的生活品質，透過專業的營養產品和教育課程，讓每一隻貓咪都能健康快樂地成長 ✨
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-10">
+        <div class="text-center card-hover bg-emerald-50/50 p-10 rounded-2xl japanese-shadow soft-border">
+          <div class="w-20 h-20 bg-emerald-100/70 rounded-full flex items-center justify-center mx-auto mb-8">
+            <span class="text-4xl">🌱</span>
+          </div>
+          <h3 class="text-xl font-light mb-6 text-slate-700">專業營養</h3>
+          <p class="text-slate-600 font-light leading-relaxed">科學配方的營養產品，為貓咪提供均衡的營養補充</p>
+        </div>
+
+        <div class="text-center card-hover bg-rose-50/50 p-10 rounded-2xl japanese-shadow soft-border">
+          <div class="w-20 h-20 bg-rose-100/70 rounded-full flex items-center justify-center mx-auto mb-8">
+            <span class="text-4xl">🌸</span>
+          </div>
+          <h3 class="text-xl font-light mb-6 text-slate-700">用心關愛</h3>
+          <p class="text-slate-600 font-light leading-relaxed">每一份產品都承載著我們對貓咪的愛與關懷</p>
+        </div>
+
+        <div class="text-center card-hover bg-sky-50/50 p-10 rounded-2xl japanese-shadow soft-border">
+          <div class="w-20 h-20 bg-sky-100/70 rounded-full flex items-center justify-center mx-auto mb-8">
+            <span class="text-4xl">✨</span>
+          </div>
+          <h3 class="text-xl font-light mb-6 text-slate-700">專業教育</h3>
+          <p class="text-slate-600 font-light leading-relaxed">提供專業的貓咪護理課程，讓主人更懂得照顧愛貓</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 產品介紹 -->
+  <section id="products" class="py-24 bg-slate-50/50">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-20">
+        <h2 class="text-4xl font-light text-slate-700 mb-6">我們的產品 🌿</h2>
+        <div class="w-16 h-0.5 bg-emerald-300 mx-auto mb-10"></div>
+        <p class="text-xl text-slate-600 max-w-3xl mx-auto font-light leading-relaxed">
+          專為貓咪設計的營養產品系列，讓您的愛貓健康成長每一天 ✨
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <!-- 卡片 1 -->
+        <div class="bg-white rounded-2xl japanese-shadow overflow-hidden card-hover soft-border">
+          <div class="h-52 bg-gradient-to-br from-orange-100/80 to-orange-200/60 flex items-center justify-center overflow-hidden">
+            <!-- 可愛 SVG -->
+            <svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <ellipse cx="60" cy="75" rx="25" ry="20" fill="#FF8C42"/>
+              <circle cx="60" cy="45" r="22" fill="#FF8C42"/>
+              <polygon points="45,30 50,15 55,30" fill="#FF8C42"/>
+              <polygon points="65,30 70,15 75,30" fill="#FF8C42"/>
+              <polygon points="47,28 50,20 53,28" fill="#FFB380"/>
+              <polygon points="67,28 70,20 73,28" fill="#FFB380"/>
+              <ellipse cx="53" cy="42" rx="3" ry="4" fill="#2D3748"/>
+              <ellipse cx="67" cy="42" rx="3" ry="4" fill="#2D3748"/>
+              <ellipse cx="53" cy="41" rx="1" ry="1.5" fill="#FFFFFF"/>
+              <ellipse cx="67" cy="41" rx="1" ry="1.5" fill="#FFFFFF"/>
+              <polygon points="60,48 58,52 62,52" fill="#E53E3E"/>
+              <path d="M60 52 Q55 55 52 52" stroke="#2D3748" stroke-width="1.5" fill="none"/>
+              <path d="M60 52 Q65 55 68 52" stroke="#2D3748" stroke-width="1.5" fill="none"/>
+              <line x1="35" y1="45" x2="45" y2="47" stroke="#2D3748" stroke-width="1"/>
+              <line x1="35" y1="50" x2="45" y2="50" stroke="#2D3748" stroke-width="1"/>
+              <line x1="75" y1="47" x2="85" y2="45" stroke="#2D3748" stroke-width="1"/>
+              <line x1="75" y1="50" x2="85" y2="50" stroke="#2D3748" stroke-width="1"/>
+              <ellipse cx="45" cy="65" rx="6" ry="12" fill="#FF8C42" transform="rotate(-30 45 65)"/>
+              <ellipse cx="75" cy="65" rx="6" ry="12" fill="#FF8C42" transform="rotate(30 75 65)"/>
+              <path d="M35 80 Q25 70 30 55" stroke="#FF8C42" stroke-width="8" fill="none"/>
+              <path d="M95 25 C95 20,85 20,85 25 C85 20,75 20,75 25 C75 35,85 40,85 40 C85 40,95 35,95 25 Z" fill="#FF69B4"/>
+            </svg>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-light mb-4 text-slate-700">貓咪營養粉 🌸</h3>
+            <p class="text-slate-600 mb-6 font-light leading-relaxed">天然營養配方，補充貓咪日常所需維生素和礦物質</p>
+            <div class="text-2xl font-light text-emerald-600 mb-6">HK$299</div>
+            <button class="w-full bg-emerald-400 text-white py-3 rounded-xl hover:bg-emerald-500 transition duration-300 font-light"
+                    onclick="window.open('https://carbonated-antlion-f36.notion.site/VNG-21aeb73180e8801aaf16f9f90cea0dbf?source=copy_link','_blank','noopener')">
+              了解詳情
+            </button>
+          </div>
+        </div>
+
+        <!-- 卡片 2 -->
+        <div class="bg-white rounded-2xl japanese-shadow overflow-hidden card-hover soft-border">
+          <div class="h-52 bg-gradient-to-br from-blue-100/80 to-blue-200/60 flex items-center justify-center">
+            <span class="text-7xl" aria-hidden="true">🐟</span>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-light mb-4 text-slate-700">凍乾零食 🌊</h3>
+            <p class="text-slate-600 mb-6 font-light leading-relaxed">新鮮魚肉凍乾製作，保留營養美味，貓咪最愛</p>
+            <div class="text-2xl font-light text-sky-600 mb-6">HK$159</div>
+            <button class="w-full bg-sky-400 text-white py-3 rounded-xl hover:bg-sky-500 transition duration-300 font-light">
+              了解詳情
+            </button>
+          </div>
+        </div>
+
+        <!-- 卡片 3 -->
+        <div class="bg-white rounded-2xl japanese-shadow overflow-hidden card-hover soft-border">
+          <div class="h-52 bg-gradient-to-br from-violet-100/80 to-violet-200/60 flex items-center justify-center">
+            <span class="text-7xl" aria-hidden="true">📚</span>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-light mb-4 text-slate-700">貓咪護理課程 ✨</h3>
+            <p class="text-slate-600 mb-6 font-light leading-relaxed">專業獸醫指導，學習貓咪營養與健康護理知識</p>
+            <div class="text-2xl font-light text-violet-600 mb-6">HK$899</div>
+            <button class="w-full bg-violet-400 text-white py-3 rounded-xl hover:bg-violet-500 transition duration-300 font-light">
+              了解詳情
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 購買連結 -->
+  <section id="purchase" class="py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-4xl font-light text-slate-700 mb-6">立即開始 🌸</h2>
+      <div class="w-16 h-0.5 bg-emerald-300 mx-auto mb-10"></div>
+      <p class="text-xl text-slate-600 mb-16 font-light leading-relaxed">
+        選擇最適合您愛貓的營養套餐，讓貓咪健康快樂每一天 ✨
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-10 mb-16">
+        <div class="bg-emerald-50/50 p-10 rounded-2xl japanese-shadow soft-border">
+          <h3 class="text-2xl font-light mb-6 text-slate-700">基礎護理套餐 🌿</h3>
+          <div class="text-4xl font-light text-emerald-600 mb-8">HK$399<span class="text-lg text-slate-500 font-light">/月</span></div>
+          <ul class="text-left space-y-4 mb-10">
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">營養粉 x1 包</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">凍乾零食 x1 包</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">基礎護理指導</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">WhatsApp 諮詢支援</span></li>
+          </ul>
+          <button class="btn-primary w-full text-white py-4 rounded-xl font-light">選擇基礎套餐</button>
+        </div>
+
+        <div class="bg-rose-50/50 p-10 rounded-2xl japanese-shadow soft-border relative">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-rose-400 text-white px-6 py-2 rounded-full text-sm font-light">推薦 🌸</div>
+          <h3 class="text-2xl font-light mb-6 text-slate-700">全方位護理套餐 ✨</h3>
+          <div class="text-4xl font-light text-rose-500 mb-8">HK$799<span class="text-lg text-slate-500 font-light">/月</span></div>
+          <ul class="text-left space-y-4 mb-10">
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">營養粉 x2 包</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">凍乾零食 x3 包</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">貓咪護理課程</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">24/7 專業諮詢</span></li>
+            <li class="flex items-center"><span class="text-emerald-500 mr-3">✓</span><span class="font-light text-slate-600">個人化營養建議</span></li>
+          </ul>
+          <button class="btn-primary w-full text-white py-4 rounded-xl font-light">選擇專業套餐</button>
+        </div>
+      </div>
+
+      <div class="bg-slate-100/50 p-10 rounded-2xl japanese-shadow soft-border">
+        <p class="text-slate-600 mb-6 font-light text-lg">需要為您的貓咪度身訂造營養方案？ 🌸</p>
+        <button class="bg-slate-500 text-white px-10 py-4 rounded-xl hover:bg-slate-600 transition duration-300 font-light">
+          聯絡我們 ✨
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 頁腳 -->
+  <footer class="bg-slate-700 text-white py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <h3 class="text-xl font-light mb-6">🌸 香港貓咪營養健康協會</h3>
+          <p class="text-slate-300 font-light leading-relaxed">守護每一隻貓咪的健康與快樂 ✨</p>
+        </div>
+        <div>
+          <h4 class="font-light mb-6">產品 🌿</h4>
+          <ul class="space-y-3 text-slate-300">
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">貓咪營養粉</a></li>
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">凍乾零食</a></li>
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">貓咪護理課程</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-light mb-6">協會 🏠</h4>
+          <ul class="space-y-3 text-slate-300">
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">關於我們</a></li>
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">聯絡我們</a></li>
+            <li><a href="#" class="hover:text-emerald-300 transition duration-300 font-light">貓咪護理資訊</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-light mb-6">聯絡資訊 📞</h4>
+          <p class="text-slate-300 mb-3 font-light">WhatsApp: +852 6779 1465</p>
+          <p class="text-slate-300 mb-3 font-light">電郵: info@hkcnwa.hk</p>
+          <p class="text-slate-300 font-light">地址: 香港九龍旺角貓咪街88號</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+        <p>&copy; 2024 香港貓咪營養健康協會. 版權所有. Made with 💖 for cats</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 手機選單切換
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 平滑滾動
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 購買／聯絡按鈕：開 WhatsApp
+    document.querySelectorAll('button').forEach(button => {
+      if (button.textContent.includes('選擇') || (button.textContent.includes('了解詳情') && !button.hasAttribute('onclick'))) {
+        button.addEventListener('click', () => window.open('https://wa.me/85267791465','_blank','noopener'));
+      }
+      if (button.textContent.includes('聯絡我們')) {
+        button.addEventListener('click', () => window.open('https://wa.me/85267791465','_blank','noopener'));
+      }
+    });
+  </script>
+</body>
+</html>
